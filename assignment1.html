@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Word Sensor App</h1>
+
+    <input type="text" id="getWord">
+    <button onclick="displayText()">Click me</button>
+
+    <p id="filterWord1"></p>
+
+
+
+
+</body>
+</html>
+<script>
+
+let getWord = document.getElementById('getWord')
+// let newWord = document.getElementById('newWord')
+let filterWord = document.getElementById('filterWord1')
+
+function displayText() {
+    getWord = getWord.value.toLowerCase()
+    filterWord = getWord.replaceAll('fuck', 'f***')
+    .replaceAll('crazy', 'c***y')
+    .replaceAll('shit', 's***')
+    .replaceAll('asshole', '***hole')
+    .replaceAll('motherfucker', 'mother****er')
+    .replaceAll('nigga', 'n****')
+    console.log(getWord.value);
+    // console.log(originalText);
+    
+    console.log(filterWord);
+    
+ 
+    filterWord1.innerHTML = filterWord
+    
+}
+   
+
+
+
+
+</script>
